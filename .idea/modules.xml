@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Average Grade/Average Grade.iml" filepath="$PROJECT_DIR$/Java Projects/Average Grade/Average Grade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Book Lending/Book Lending.iml" filepath="$PROJECT_DIR$/Java Projects/Book Lending/Book Lending.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Calculator/Calculator.iml" filepath="$PROJECT_DIR$/Java Projects/Calculator/Calculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Costumer Data/Costumer Data.iml" filepath="$PROJECT_DIR$/Java Projects/Costumer Data/Costumer Data.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Film Selection/Film Selection.iml" filepath="$PROJECT_DIR$/Java Projects/Film Selection/Film Selection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Projects-1DS-AMS.iml" filepath="$PROJECT_DIR$/.idea/Projects-1DS-AMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Pythagorean Theorem/Pythagorean Theorem.iml" filepath="$PROJECT_DIR$/Java Projects/Pythagorean Theorem/Pythagorean Theorem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Quadratic Equation/Quadratic Equation.iml" filepath="$PROJECT_DIR$/Java Projects/Quadratic Equation/Quadratic Equation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Projects/Triangle Type/Triangle Type.iml" filepath="$PROJECT_DIR$/Java Projects/Triangle Type/Triangle Type.iml" />
+    </modules>
+  </component>
+</project>
