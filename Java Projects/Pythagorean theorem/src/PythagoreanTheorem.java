@@ -57,7 +57,7 @@ public class PythagoreanTheorem extends JFrame {
                     a = Double.parseDouble(textvalueA.getText().trim().replace(",", "."));
                     b = Double.parseDouble(textvalueB.getText().trim().replace(",", "."));
                 } catch (NumberFormatException ex) {
-                    mostrarErro("Type only valid numbers");
+                    showError("Type only valid numbers");
                     return;
                 }
 
@@ -73,7 +73,7 @@ public class PythagoreanTheorem extends JFrame {
         setVisible(true);
     }
 
-    private void mostrarErro(String mensagem) {
+    private void showError(String mensagem) {
         hypotenuse.setForeground(Color.RED);
         hypotenuse.setText(mensagem);
     }

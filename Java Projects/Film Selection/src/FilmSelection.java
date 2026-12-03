@@ -58,13 +58,13 @@ public class FilmSelection extends JFrame {
             public void actionPerformed(ActionEvent e) {
                 boolean selection = false;
 
-                if (action.isSelected()) { mostrarImagem("Action", "John_Wick_3_Parabellum.png"); selection = true; }
-                if (comedy.isSelected()) { mostrarImagem("Comedy", "Os_Farofeiros.png"); selection = true; }
-                if (romcom.isSelected()) { mostrarImagem("Romantic Comedy", "10_Things_I_Hate_About_You.png"); selection = true; }
-                if (fiction.isSelected()) { mostrarImagem("Fiction", "Dune_2021.png"); selection = true; }
-                if (romance.isSelected()) { mostrarImagem("Romance", "The_Notebook_poster.png"); selection = true; }
-                if (suspense.isSelected()) { mostrarImagem("Suspense", "Parasita.png"); selection = true; }
-                if (horror.isSelected()) { mostrarImagem("Horror", "Invocacao_do_mal.png"); selection = true; }
+                if (action.isSelected()) { showImage("Action", "John_Wick_3_Parabellum.png"); selection = true; }
+                if (comedy.isSelected()) { showImage("Comedy", "Os_Farofeiros.png"); selection = true; }
+                if (romcom.isSelected()) { showImage("Romantic Comedy", "10_Things_I_Hate_About_You.png"); selection = true; }
+                if (fiction.isSelected()) { showImage("Fiction", "Dune_2021.png"); selection = true; }
+                if (romance.isSelected()) { showImage("Romance", "The_Notebook_poster.png"); selection = true; }
+                if (suspense.isSelected()) { showImage("Suspense", "Parasita.png"); selection = true; }
+                if (horror.isSelected()) { showImage("Horror", "Invocacao_do_mal.png"); selection = true; }
 
                 if (!selection) {
                     JOptionPane.showMessageDialog(null, "Select a genre.", "Warn!", JOptionPane.WARNING_MESSAGE);
@@ -83,7 +83,7 @@ public class FilmSelection extends JFrame {
         setLocationRelativeTo(null);
 
     }
-    private void mostrarImagem(String genre, String nomeArquivo) {
+    private void showImage(String genre, String nomeArquivo) {
         File file = new File("images", nomeArquivo);
 
         if (!file.exists()) {
